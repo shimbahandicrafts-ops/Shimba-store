@@ -1,0 +1,6 @@
+{
+  "name": "Shimba",
+  "description": "Shimba Handicrafts & Jewellery — Handcrafted by Nature. Made for You. Natural gemstone jewellery, handmade jewellery, spiritual statues, and sculptures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

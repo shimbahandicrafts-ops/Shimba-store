@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Shimba</string>
+    <string name="brand_full_name">Shimba Handicrafts &amp; Jewellery</string>
+    <string name="brand_tagline">Handcrafted by Nature. Made for You.</string>
+    <string name="brand_banner_message">SHIMBA – Handcrafted by Nature. Made for You.</string>
+    <string name="gemstone_disclaimer">Disclaimer: Spiritual benefits and chakra associations are based on traditional beliefs and are not scientifically established medical claims.</string>
+    <string name="testimonials_heading">Loved by Our Customers – Real Stories, Real Smiles</string>
+    <string name="upi_only_notice">UPI Payments Only — Protected Checkout (Google Pay, PhonePe, Paytm UPI, BHIM &amp; All UPI Apps)</string>
+    <string name="error_invalid_email">Please enter a valid email address.</string>
+    <string name="error_out_of_stock">This item is currently out of stock.</string>
+</resources>
